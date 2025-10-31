@@ -1,0 +1,502 @@
+
+.mainprincipal{
+  background-color: rgb(0, 126, 167);
+  width: 100%;
+  height: 50px;
+}
+
+ /*navegador*/
+nav{
+    width: 100%;
+    height: 200px;
+    background-color:rgb(0, 0, 0);; 
+}
+
+body{
+  background-color: black;
+  width: 100%;
+  height: 5000px;
+}
+.iconos{
+    margin: auto;
+    display: flex;
+    color:aliceblue;
+    font-size: 0.8em;
+}
+.tituloproyecto{
+  color: aliceblue;
+  font-size: 1em;
+  width: 100%;
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+    height: 55px;
+    width:5%;
+    height:30px;
+    margin:20px;
+}
+ 
+a:hover img{
+  scale: 1em;
+}
+
+/*----------------------------------slyder------------------------------------*/
+
+main{
+  background-color: rgb(0, 0, 0);
+  width: 100%;
+}
+
+
+* {box-sizing:border-box}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 700px;
+  position: relative;
+  margin:auto;
+
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align:center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+.main1{
+    width: 100%;
+    height: 75px;
+    background-color: rgb(0, 0, 0);  
+    align-content: normal; 
+    margin: auto;
+    text-align: center;
+    color: rgb(170, 128, 255);
+    font-size: 1.6em;
+}
+
+ /*menú*/
+.main2{
+    width: 100%;
+    height: 250px;
+    background-color: rgb(0, 0, 0);  
+    align-content: normal; 
+    margin: auto;
+    text-align: center;
+    color: aliceblue;
+    font-size: 1em;
+}
+
+.container {
+  position:relative;
+  width: 30%;
+  margin: auto;
+
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 550px;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgb(0, 126, 167);
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  -webkit-transform: scale(0);
+  -ms-transform: scale(0);
+  transform: scale(0);
+  -webkit-transition: .3s ease;
+  transition: .3s ease;
+  border-radius: 550px;
+}
+
+.container:hover .overlay {
+  -webkit-transform: scale(1);
+  -ms-transform: scale(1);
+  transform: scale(1);
+}
+
+.text {
+  color: white;
+  font-size: 1em;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.main3{
+  width: 100%;
+  height: 75px;
+  text-align: center;
+  font-size: 1.6em;
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 51, 119);
+}
+
+.main4{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(0, 0, 0);  
+    align-content: normal; 
+    margin: auto;
+    text-align: center;
+    color: aliceblue;
+    font-size: 1em;
+    display: flex;
+}
+.container {
+  position:relative;
+  width: 30%;
+
+}
+
+.image {
+  display: block;
+  width: 90%;
+  height: auto;
+  border-radius: 550px;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgb(123, 129, 131);
+  overflow: hidden;
+  width: 90%;
+  height: 100%;
+  -webkit-transform: scale(0);
+  -ms-transform: scale(0);
+  transform: scale(0);
+  -webkit-transition: .3s ease;
+  transition: .3s ease;
+  border-radius: 550px;
+}
+
+.container:hover .overlay {
+  -webkit-transform: scale(1);
+  -ms-transform: scale(1);
+  transform: scale(1);
+}
+
+.text {
+  color: white;
+  font-size: 0.9em;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.main5{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(0, 0, 0);  
+    align-content: normal; 
+    text-align: center;
+    color: rgb(102, 128, 255);
+    font-size: 1.6em;
+}
+
+
+
+
+.main6{
+  width: 100%;
+  height: 40px;
+  background-color: rgb(0, 0, 0);  
+  align-content: normal; 
+  text-align:left;
+  margin: 35PX;
+  color:rgb(170, 128, 255);
+  font-size: 1em;
+}
+.main7{
+  width: 100%;
+  height: 400px;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  font-size: 0.8em;
+  color: aliceblue;
+}
+.collage1{
+  width: 30%;
+  height:350px ;
+  margin:35px;
+}
+.objetivo1{
+  width: 26%;
+  height: 265px;
+  border-radius: 50%;
+  background-color: rgb(123, 129, 131);
+  text-align: center;
+  align-content: center;
+  margin-top: 55px;
+  border-style: solid;
+  border-color: aliceblue;
+}
+.desarrollo1{
+  width: 26%;
+  height: 265px;
+  border-radius: 50%;
+  background-color: rgb(123, 129, 131);
+  text-align: center;
+  align-content: center;
+  margin-top: 55px;
+  margin-left: 20px;
+  border-style: solid;
+  border-color: aliceblue;
+}
+
+
+
+
+
+
+
+.main8{
+  width: 100%;
+  height: 40px;
+  background-color: rgb(0, 0, 0);  
+  align-content: normal; 
+  text-align:left;
+  margin: 35PX;
+  color: rgb(255, 51, 119);
+  font-size: 1em;
+}
+.main9{
+  width: 100%;
+  height: 500px;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  font-size: 0.9em;
+  color: aliceblue;
+}
+.collage2{
+  width: 30%;
+  height:450px ;
+  margin: 35px;
+}
+.objetivo1{
+  width: 26%;
+  height: 265px;
+  border-radius: 50%;
+  background-color: rgb(123, 129, 131);
+  text-align: center;
+  align-content: center;
+  margin-top: 55px;
+  border-style: solid;
+  border-color: aliceblue;
+}
+.desarrollo1{
+  width: 26%;
+  height: 265px;
+  border-radius: 50%;
+  background-color: rgb(123, 129, 131);
+  text-align: center;
+  align-content: center;
+  margin-top: 55px;
+  margin-left: 20px;
+  border-style: solid;
+  border-color: aliceblue;
+}
+
+
+
+
+
+.main10{
+  width: 100%;
+  height: 40px;
+  background-color: rgb(0, 0, 0);  
+  align-content: normal; 
+  text-align:left;
+  margin: 35PX;
+  color: rgb(102, 128, 255);
+  font-size: 1em;
+  display: flex;
+}
+.main11{
+  width: 100%;
+  height: 450px;
+  background-color: rgb(0, 0, 0);
+  display:flex;
+  font-size: 0.9em;
+  color: aliceblue;
+}
+.collage3{
+  width: 30%;
+  height:400px ;
+  margin:35px;
+}
+.objetivo1{
+  width: 26%;
+  height: 265px;
+  border-radius: 50%;
+  background-color: rgb(123, 129, 131);
+  text-align: center;
+  align-content: center;
+  margin-top: 55px;
+  border-style: solid;
+  border-color: aliceblue;
+}
+.desarrollo1{
+  width: 26%;
+  height: 265px;
+  border-radius: 50%;
+  background-color: rgb(123, 129, 131);
+  text-align: center;
+  align-content: center;
+  margin-top: 55px;
+  margin-left: 20px;
+  border-style: solid;
+  border-color: aliceblue;
+}
+
+
+
+
+
+
+.main12{
+  width: 100%;
+  height: 40px;
+  background-color: rgb(0, 0, 0);  
+  align-content: normal; 
+  text-align:left;
+  margin: 35PX;
+  color: rgb(255, 153, 51);
+  font-size: 1em;
+}
+.main13{
+  width: 100%;
+  height: 450px;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  font-size: 0.9em;
+  color:aliceblue;
+}
+.collage4{
+  width: 30%;
+  height:400px ;
+  margin:35px;
+}
+.objetivo1{
+  width: 26%;
+  height: 265px;
+  border-radius: 50%;
+  background-color: rgb(123, 129, 131);
+  text-align: center;
+  align-content: center;
+  margin-top: 55px;
+  border-style: solid;
+  border-color: aliceblue;
+}
+.desarrollo1{
+  width: 26%;
+  height: 265px;
+  border-radius: 50%;
+  background-color: rgb(123, 129, 131);
+  text-align: center;
+  align-content: center;
+  margin-top: 55px;
+  margin-left: 20px;
+  border-style: solid;
+  border-color: aliceblue;
+}
+
+
+
+
+
+    
